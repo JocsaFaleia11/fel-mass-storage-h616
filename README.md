@@ -31,7 +31,7 @@ sudo apt install sunxi-tools
 
 1. **Clone este repositório:**
    ```bash
-   git clone https://github.com/JocsaFaleia11/fel-mass-storage-h616
+   git clone https://github.com/JocsaFaleia11/fel-mass-storage-h616.git
    cd fel-mass-storage-h616
    ```
 
